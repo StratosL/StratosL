@@ -38,6 +38,7 @@ I write at [Stratos on Tech](https://blog.stratoslouvaris.gr/) — breaking down
 
 | Article | Topic |
 |---------|-------|
+| [AI Agent Memory Poisoning: How One Prompt Injection Becomes Permanent](https://blog.stratoslouvaris.gr/ai-agent-memory-poisoning/) | Agent security, memory poisoning |
 | [Single-Agent vs Multi-Agent Architecture: Where You Can Afford to Lose Context](https://blog.stratoslouvaris.gr/single-agent-vs-multi-agent-architecture-where-you-can-afford-to-lose-context/) | Multi-agent architecture, context handoffs |
 | [Agent Harness Explained: What It Is, When to Use One, and How to Build Your Own](https://blog.stratoslouvaris.gr/agent-harness-explained/) | Agent harness, context engineering |
 | [Building an Eval Stack That Catches Regressions: Judges, RAG Metrics, and CI Gates (Part 2 of 2)](https://blog.stratoslouvaris.gr/llm-judges-eval-frameworks-part-2/) | Evals, LLM judges, CI gates |
