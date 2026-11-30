@@ -24,6 +24,7 @@ My work sits at the intersection of three things:
 
 | Project | What It Does |
 |---------|-------------|
+| **[Digital Twin Chatbot](https://github.com/StratosL/digital-twin-chatbot)** | An open-source AI twin for a personal website. It answers in the first person from a knowledge base you write, guards every streamed chunk, and stores nothing. Live on [stratoslouvaris.gr](https://stratoslouvaris.gr) |
 | **[Artemis](https://github.com/StratosL/Artemis)** | Personal productivity web app implementing proven productivity techniques with a modern, dark-themed interface |
 | **[Athena](https://github.com/StratosL/Athena)** | AI-powered application built with TypeScript |
 | **[Arete](https://github.com/StratosL/Arete)** | AI-powered tool built with Python |
