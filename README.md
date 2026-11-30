@@ -38,6 +38,7 @@ I write at [Stratos on Tech](https://blog.stratoslouvaris.gr/) — breaking down
 
 | Article | Topic |
 |---------|-------|
+| [Digital Twin Chatbot: How I Built an Open-Source AI Twin for My Website](https://blog.stratoslouvaris.gr/digital-twin-chatbot/) | AI twin, guarded streaming, open source |
 | [AI Agent Memory Poisoning: How One Prompt Injection Becomes Permanent](https://blog.stratoslouvaris.gr/ai-agent-memory-poisoning/) | Agent security, memory poisoning |
 | [Single-Agent vs Multi-Agent Architecture: Where You Can Afford to Lose Context](https://blog.stratoslouvaris.gr/single-agent-vs-multi-agent-architecture-where-you-can-afford-to-lose-context/) | Multi-agent architecture, context handoffs |
 | [Agent Harness Explained: What It Is, When to Use One, and How to Build Your Own](https://blog.stratoslouvaris.gr/agent-harness-explained/) | Agent harness, context engineering |
